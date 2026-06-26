@@ -125,13 +125,13 @@ Contains the machine learning resources.
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/shirley202/academic-risk-prediction-system.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd capstone
+cd academic-risk-prediction-system
 ```
 
 3. Install the required dependencies:
