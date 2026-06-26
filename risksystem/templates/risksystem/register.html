@@ -1,0 +1,41 @@
+{% extends "risksystem/base.html" %}
+
+{% block body %}
+
+<h2>Register</h2>
+
+{% if message %}
+<div class="alert alert-danger">
+    {{ message }}
+</div>
+{% endif %}
+
+<form method="post">
+
+    {% csrf_token %}
+
+    <input class="form-control mb-3"
+           name="username"
+           placeholder="Username">
+
+    <input class="form-control mb-3"
+           name="email"
+           placeholder="Email">
+
+    <input class="form-control mb-3"
+           type="password"
+           name="password"
+           placeholder="Password">
+
+    <input class="form-control mb-3"
+           type="password"
+           name="confirmation"
+           placeholder="Confirm Password">
+
+    <button class="btn btn-success">
+        Register
+    </button>
+
+</form>
+
+{% endblock %}

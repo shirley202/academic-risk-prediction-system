@@ -1,0 +1,39 @@
+{% extends "risksystem/base.html" %}
+
+{% block body %}
+
+<div class="card">
+
+    <div class="card-body">
+
+        <h2>Prediction Result</h2>
+
+        <hr>
+
+        <p>
+            <strong>Student:</strong>
+            {{ student.name }}
+        </p>
+
+        <p>
+            <strong>Prediction:</strong>
+            {{ prediction }}
+        </p>
+
+        <p>
+            <strong>Probability:</strong>
+            {{ probability }}%
+        </p>
+
+        <a
+            href="{% url 'students' %}"
+            class="btn btn-primary"
+        >
+            Back
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

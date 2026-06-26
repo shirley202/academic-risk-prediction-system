@@ -1,0 +1,25 @@
+{% extends "risksystem/base.html" %}
+
+{% block title %}
+Academic Risk Prediction System
+{% endblock %}
+
+{% block body %}
+
+<div class="text-center mt-5">
+
+    <h1 class="display-3 fw-bold">
+        Academic Risk Prediction System
+    </h1>
+
+    <p class="lead mt-3">
+        Predict academic risk levels and identify students who may need additional support.
+    </p>
+
+    <a href="{% url 'students' %}" class="btn btn-primary btn-lg mt-3">
+        Manage Students
+    </a>
+
+</div>
+
+{% endblock %}
